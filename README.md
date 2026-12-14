@@ -1,6 +1,6 @@
 # Predicting Smoking Status from Health Indicators
 
-By Anneliise Larson
+Anneliise Larson
 
 Can routine health-checkup measurements (body measurements, blood tests, vision and hearing, dental) predict whether someone smokes?
 

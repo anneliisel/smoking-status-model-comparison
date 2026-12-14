@@ -1,5 +1,7 @@
 # Predicting Smoking Status from Health Indicators
 
+By Anneliise Larson
+
 Can routine health-checkup measurements (body measurements, blood tests, vision and hearing, dental) predict whether someone smokes?
 
 This project builds a **logistic regression classifier from scratch** (plain Python loops, no ML library) and compares it with scikit-learn's logistic regression, a Random Forest and Gradient Boosting. It checks how stable the comparison is with 5-fold cross-validation and asks whether the models' most important features are standing in for something that is not in the data.
@@ -27,10 +29,10 @@ Limitations: one train/test split, a fixed 0.5 threshold, untuned model settings
 
 ## Data
 
-The data comes from Kaggle. It is not included in this repository: download it from Kaggle and put `train.csv` in the project folder, where the notebook reads it.
+The data comes from the Kaggle competition [binary-classification-of-smoking-status](https://www.kaggle.com/competitions/binary-classification-of-smoking-status/overview). It is not included in this repository: download it from Kaggle and put `train.csv` in the project folder, where the notebook reads it.
 
 - 15,000 labeled people, 22 health measurements each, plus an `id` column and the binary `smoking` target.
-- The files came from a Kaggle download named `binary-classification-of-smoking-status`. The columns match Kaggle's Playground Series S3E24, "Binary Prediction of Smoker Status using Bio-Signals".
+- The columns match Kaggle's Playground Series S3E24, "Binary Prediction of Smoker Status using Bio-Signals".
 - Only `train.csv` is needed. The unlabeled `test.csv` and `sample_submission.csv` that come with the download are not used.
 
 ## Run it

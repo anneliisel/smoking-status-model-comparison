@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Data files (download separately, see README)
+*.csv
+binary-classification-of-smoking-status*/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
